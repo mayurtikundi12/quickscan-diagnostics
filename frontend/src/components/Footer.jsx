@@ -43,6 +43,38 @@ const Footer = () => {
             </ul>
           </div>
 
+          {/* Legal */}
+          <div>
+            <h3 className="text-white font-semibold mb-4">Legal</h3>
+            <ul className="space-y-2">
+              <li>
+                <Link to="/terms-of-use" className="text-sm hover:text-yellow-400 transition-colors">
+                  Terms of Use
+                </Link>
+              </li>
+              <li>
+                <Link to="/privacy-policy" className="text-sm hover:text-yellow-400 transition-colors">
+                  Privacy Policy
+                </Link>
+              </li>
+              <li>
+                <Link to="/refund-policy" className="text-sm hover:text-yellow-400 transition-colors">
+                  Refund Policy
+                </Link>
+              </li>
+              <li>
+                <Link to="/terms-and-conditions" className="text-sm hover:text-yellow-400 transition-colors">
+                  Terms & Conditions
+                </Link>
+              </li>
+              <li>
+                <Link to="/patient-consent" className="text-sm hover:text-yellow-400 transition-colors">
+                  Patient Consent
+                </Link>
+              </li>
+            </ul>
+          </div>
+
           {/* Contact Info */}
           <div>
             <h3 className="text-white font-semibold mb-4">Contact Us</h3>
