@@ -232,6 +232,75 @@ const Home = () => {
         </div>
       </section>
 
+      {/* Testimonials Section */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold text-gray-900 mb-4">What Our Patients Say</h2>
+            <p className="text-xl text-gray-600">Real experiences from real people</p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {[
+              {
+                name: 'Priya Sharma',
+                location: 'Delhi',
+                text: 'The Pregnancy Pass made our journey so comfortable. Priority slots meant no waiting, and seeing our baby in 3D was magical! Dr. Singla and his team are wonderful.',
+                rating: 5
+              },
+              {
+                name: 'Rajesh Kumar',
+                location: 'South Delhi',
+                text: 'The VIP Pass saved me so much money! Got all my family\'s scans done with priority service. The location near AIIMS is super convenient. Highly recommended!',
+                rating: 5
+              },
+              {
+                name: 'Anjali Mehta',
+                location: 'Gautam Nagar',
+                text: 'No more waiting in long queues. The priority slots and digital reports make healthcare so convenient. The staff is caring and professional.',
+                rating: 5
+              },
+              {
+                name: 'Amit & Neha',
+                location: 'New Delhi',
+                text: 'Best decision we made during pregnancy! The 50% discount and personalized care made every visit special. The 3D/4D images are precious memories!',
+                rating: 5
+              },
+              {
+                name: 'Vikram Singh',
+                location: 'Hauz Khas',
+                text: 'The free health screening with VIP Pass detected early signs I wasn\'t aware of. This service literally saved my life! Forever grateful to the team.',
+                rating: 5
+              },
+              {
+                name: 'Ritu Verma',
+                location: 'Vasant Kunj',
+                text: 'Dr. Singla\'s expertise gave us peace of mind throughout the pregnancy. The GE Voluson technology provides crystal-clear images. Exceptional service!',
+                rating: 5
+              }
+            ].map((testimonial, index) => (
+              <div 
+                key={index} 
+                className="bg-gradient-to-br from-yellow-50 to-white p-6 rounded-2xl shadow-lg border border-yellow-100 hover:shadow-xl transition-shadow"
+              >
+                <div className="flex mb-3">
+                  {[...Array(testimonial.rating)].map((_, i) => (
+                    <svg key={i} className="w-5 h-5 text-yellow-500 fill-current" viewBox="0 0 20 20">
+                      <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                    </svg>
+                  ))}
+                </div>
+                <p className="text-gray-700 mb-4 italic leading-relaxed">"{testimonial.text}"</p>
+                <div>
+                  <p className="font-semibold text-gray-900">{testimonial.name}</p>
+                  <p className="text-sm text-gray-600">{testimonial.location}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Location Section */}
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
